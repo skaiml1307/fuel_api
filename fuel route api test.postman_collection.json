@@ -1,0 +1,45 @@
+{
+  "info": {
+    "_postman_id": "8d9af81f-1b80-4d7c-8f76-3bb0dc611ec0",
+    "name": "fuel route api test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53738829",
+    "_collection_link": "https://go.postman.co/collection/53738829-8d9af81f-1b80-4d7c-8f76-3bb0dc611ec0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/route/?start=-74.006,40.7128&finish=-118.2437,34.0522",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "-74.006,40.7128"
+            },
+            {
+              "key": "finish",
+              "value": "-118.2437,34.0522"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
